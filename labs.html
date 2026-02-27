@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Labs - Department of CSE</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            vertical-align: top;
+        }
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+        .nav a:hover {
+            background-color: #555;
+        }
+        .nav img {
+            vertical-align: middle;
+            width: 20px;
+            height: 20px;
+        }
+        .content {
+            padding: 30px;
+            background-color: white;
+            min-height: 500px;
+        }
+        .lab-card {
+            display: inline-block;
+            width: 45%;
+            margin: 20px 2%;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border: 2px solid #1e3c72;
+            border-radius: 10px;
+            vertical-align: top;
+        }
+        .lab-card h3 {
+            color: #1e3c72;
+            border-bottom: 2px solid #1e3c72;
+            padding-bottom: 10px;
+        }
+        .lab-card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .lab-card li {
+            padding: 8px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        .lab-stats {
+            display: table;
+            width: 100%;
+            margin: 30px 0;
+        }
+        .stat-item {
+            display: table-cell;
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td colspan="2" class="header">
+                <h1>🔬 Our Laboratories</h1>
+                <p>State-of-the-art Facilities for Practical Learning</p>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="nav">
+                <a href="index.html"><img src="images/home.png" alt="Home"> Home</a>
+                <a href="about.html"><img src="images/about.png" alt="About"> About</a>
+                <a href="faculty.html"><img src="images/faculty.png" alt="Faculty"> Faculty</a>
+                <a href="labs.html"><img src="images/labs.png" alt="Labs"> Labs</a>
+                <a href="contact.html"><img src="images/contact.png" alt="Contact"> Contact</a>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="content">
+                <div class="lab-stats">
+                    <div class="stat-item">
+                        <h2>6</h2>
+                        <p>Specialized Labs</p>
+                    </div>
+                    <div class="stat-item">
+                        <h2>250+</h2>
+                        <p>Computer Systems</p>
+                    </div>
+                    <div class="stat-item">
+                        <h2>24/7</h2>
+                        <p>Lab Access</p>
+                    </div>
+                </div>
+
+                <h2>💻 Computing Labs</h2>
+                
+                <div class="lab-card">
+                    <h3>🖥️ Programming Lab</h3>
+                    <ul>
+                        <li><b>Location:</b> Block A, Ground Floor</li>
+                        <li><b>Capacity:</b> 50 Students</li>
+                        <li><b>Systems:</b> 50 Core i7 Workstations</li>
+                        <li><b>Software:</b> VS Code, Eclipse, Python, Java, C++</li>
+                        <li><b>OS:</b> Windows 11, Ubuntu Linux</li>
+                    </ul>
+                </div>
+
+                <div class="lab-card">
+                    <h3>🌐 Networking Lab</h3>
+                    <ul>
+                        <li><b>Location:</b> Block A, First Floor</li>
+                        <li><b>Capacity:</b> 30 Students</li>
+                        <li><b>Equipment:</b> Cisco Routers, Switches, Firewalls</li>
+                        <li><b>Software:</b> Packet Tracer, Wireshark</li>
+                        <li><b>Special Features:</b> Network Simulation</li>
+                    </ul>
+                </div>
+
+                <div class="lab-card">
+                    <h3>🤖 AI & Machine Learning Lab</h3>
+                    <ul>
+                        <li><b>Location:</b> Block B, Second Floor</li>
+                        <li><b>Capacity:</b> 40 Students</li>
+                        <li><b>Systems:</b> GPU-enabled Workstations</li>
+                        <li><b>Software:</b> TensorFlow, PyTorch, Keras</li>
+                        <li><b>Research Focus:</b> Deep Learning, NLP</li>
+                    </ul>
+                </div>
+
+                <div class="lab-card">
+                    <h3>📱 Mobile App Development Lab</h3>
+                    <ul>
+                        <li><b>Location:</b> Block B, First Floor</li>
+                        <li><b>Capacity:</b> 35 Students</li>
+                        <li><b>Equipment:</b> iOS/Android Testing Devices</li>
+                        <li><b>Software:</b> Android Studio, Xcode, Flutter</li>
+                        <li><b>Special Features:</b> Cross-platform Development</li>
+                    </ul>
+                </div>
+
+                <div class="lab-card">
+                    <h3>🔒 Cyber Security Lab</h3>
+                    <ul>
+                        <li><b>Location:</b> Block A, Second Floor</li>
+                        <li><b>Capacity:</b> 30 Students</li>
+                        <li><b>Equipment:</b> Security Appliances</li>
+                        <li><b>Software:</b> Kali Linux, Metasploit</li>
+                        <li><b>Special Features:</b> Ethical Hacking</li>
+                    </ul>
+                </div>
+
+                <div class="lab-card">
+                    <h3>🎮 Game Development Lab</h3>
+                    <ul>
+                        <li><b>Location:</b> Block B, Third Floor</li>
+                        <li><b>Capacity:</b> 25 Students</li>
+                        <li><b>Systems:</b> High-end Gaming PCs</li>
+                        <li><b>Software:</b> Unity, Unreal Engine</li>
+                        <li><b>Special Features:</b> VR Development Kit</li>
+                    </ul>
+                </div>
+
+                <h2>📊 Lab Usage Schedule</h2>
+                <table border="1" cellpadding="10" cellspacing="0" width="100%">
+                    <tr bgcolor="#1e3c72">
+                        <th><font color="white">Lab Name</font></th>
+                        <th><font color="white">Morning</font></th>
+                        <th><font color="white">Afternoon</font></th>
+                        <th><font color="white">Evening</font></th>
+                    </tr>
+                    <tr align="center">
+                        <td>Programming Lab</td>
+                        <td>Open Lab</td>
+                        <td>Data Structures</td>
+                        <td>Web Dev</td>
+                    </tr>
+                    <tr align="center">
+                        <td>Networking Lab</td>
+                        <td>Computer Networks</td>
+                        <td>Open Lab</td>
+                        <td>Security</td>
+                    </tr>
+                    <tr align="center">
+                        <td>AI Lab</td>
+                        <td>Machine Learning</td>
+                        <td>Research</td>
+                        <td>Open Lab</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="footer">
+                <p>&copy; 2024 Department of Computer Science | All Rights Reserved</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

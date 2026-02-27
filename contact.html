@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Department of CSE</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            vertical-align: top;
+        }
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+        .nav a:hover {
+            background-color: #555;
+        }
+        .nav img {
+            vertical-align: middle;
+            width: 20px;
+            height: 20px;
+        }
+        .content {
+            padding: 30px;
+            background-color: white;
+            min-height: 500px;
+        }
+        .contact-info {
+            display: table;
+            width: 100%;
+        }
+        .info-box {
+            display: table-cell;
+            width: 33%;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+        }
+        .info-box h3 {
+            color: #1e3c72;
+        }
+        .map-box {
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #f0f0f0;
+            text-align: center;
+        }
+        .contact-form {
+            width: 50%;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border: 2px solid #1e3c72;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #1e3c72;
+            font-weight: bold;
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .form-group textarea {
+            height: 100px;
+        }
+        .submit-btn {
+            background-color: #1e3c72;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .submit-btn:hover {
+            background-color: #2a5298;
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .emergency-contact {
+            background-color: #ff4444;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td colspan="2" class="header">
+                <h1>📞 Contact Us</h1>
+                <p>Get in Touch with the Department</p>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="nav">
+                <a href="index.html"><img src="images/home.png" alt="Home"> Home</a>
+                <a href="about.html"><img src="images/about.png" alt="About"> About</a>
+                <a href="faculty.html"><img src="images/faculty.png" alt="Faculty"> Faculty</a>
+                <a href="labs.html"><img src="images/labs.png" alt="Labs"> Labs</a>
+                <a href="contact.html"><img src="images/contact.png" alt="Contact"> Contact</a>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="content">
+                <div class="contact-info">
+                    <div class="info-box">
+                        <h3>📍 Address</h3>
+                        <p>Department of Computer Science & Engineering<br>
+                        University of Technology<br>
+                        Main Campus, Block B<br>
+                        Lahore - 54000, Pakistan</p>
+                    </div>
+                    <div class="info-box">
+                        <h3>📧 Email</h3>
+                        <p>General Inquiries:<br>
+                        <b>info@csdepartment.edu</b><br><br>
+                        Admissions:<br>
+                        <b>admissions@csdepartment.edu</b></p>
+                    </div>
+                    <div class="info-box">
+                        <h3>📞 Phone</h3>
+                        <p>Office: +92-42-12345678<br>
+                        Fax: +92-42-12345679<br>
+                        <b>Mon-Fri: 9:00 AM - 5:00 PM</b></p>
+                    </div>
+                </div>
+
+                <div class="emergency-contact">
+                    <h2>🚨 Emergency Contact</h2>
+                    <p><b>24/7 Helpline:</b> +92-XXX-XXXXXXX | <b>Security:</b> +92-XXX-XXXXXXX</p>
+                </div>
+
+                <div class="map-box">
+                    <h3>📍 Find Us Here</h3>
+                    <img src="images/map-placeholder.png" alt="Department Location Map" width="600" height="300">
+                    <p><i>(Interactive map would be embedded here)</i></p>
+                </div>
+
+                <h2 align="center">✉️ Send us a Message</h2>
+                <div class="contact-form">
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label>Your Name:</label>
+                            <input type="text" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address:</label>
+                            <input type="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Subject:</label>
+                            <input type="text" placeholder="Message subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Message:</label>
+                            <textarea placeholder="Type your message here..." required></textarea>
+                        </div>
+                        <div class="form-group" align="center">
+                            <button type="submit" class="submit-btn">📨 Send Message</button>
+                        </div>
+                    </form>
+                </div>
+
+                <h2>👥 Departmental Contacts</h2>
+                <table border="1" cellpadding="10" cellspacing="0" width="100%">
+                    <tr bgcolor="#1e3c72">
+                        <th><font color="white">Department</font></th>
+                        <th><font color="white">Contact Person</font></th>
+                        <th><font color="white">Email</font></th>
+                        <th><font color="white">Extension</font></th>
+                    </tr>
+                    <tr>
+                        <td>Chairperson Office</td>
+                        <td>Dr. Sarah Ahmed</td>
+                        <td>chair@csdepartment.edu</td>
+                        <td>101</td>
+                    </tr>
+                    <tr>
+                        <td>Admissions</td>
+                        <td>Mr. Ali Raza</td>
+                        <td>admissions@csdepartment.edu</td>
+                        <td>102</td>
+                    </tr>
+                    <tr>
+                        <td>Examinations</td>
+                        <td>Ms. Saima Khan</td>
+                        <td>exams@csdepartment.edu</td>
+                        <td>103</td>
+                    </tr>
+                    <tr>
+                        <td>Student Affairs</td>
+                        <td>Mr. Bilal Ahmed</td>
+                        <td>studentaffairs@csdepartment.edu</td>
+                        <td>104</td>
+                    </tr>
+                    <tr>
+                        <td>IT Support</td>
+                        <td>Mr. Usman Chaudhry</td>
+                        <td>itsupport@csdepartment.edu</td>
+                        <td>105</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="footer">
+                <p>&copy; 2024 Department of Computer Science | All Rights Reserved</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
